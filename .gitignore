@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+#... do not ignore directories
+!*/
+
+#... do not ignore .c files, .h files, and gitignore
+!*.c
+!*.h
+!*.gitignore
+
