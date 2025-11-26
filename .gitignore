@@ -9,3 +9,7 @@
 !*.h
 !*.gitignore
 
+#... do not ignore html and js files
+!*.html
+!*.js
+
