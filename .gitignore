@@ -13,3 +13,6 @@
 !*.html
 !*.js
 
+#... do not ignore README
+!*README.md
+
