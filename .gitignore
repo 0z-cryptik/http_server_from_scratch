@@ -5,7 +5,7 @@
 !*/
 
 #... do not ignore .c files, .h files, and gitignore
-!*my_server.c
+!*.c
 !*.h
 !*.gitignore
 
