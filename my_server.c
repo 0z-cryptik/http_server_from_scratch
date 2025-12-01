@@ -1,8 +1,16 @@
 #include "my_server.h"
+#include <stdlib.h>
+#include <unistd.h>
+#include <stdio.h>
+
+void error_terminate(char *message) {
+  perror(message);
+  exit(EXIT_FAILURE);
+}
 
 struct Server server_constructor(int domain, int service, int protocol,
                                  int port, unsigned long interface, int backlog,
-                                 void (*launch)(void)) {
+                                 void (*launch)(struct Server *server)) {
   struct Server my_server;
 
   my_server.domain = domain;
